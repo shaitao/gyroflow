@@ -1696,6 +1696,7 @@ dependencies = [
  "fs_extra",
  "futures-intrusive",
  "gyroflow-core",
+ "gyroflow-render",
  "human-sort",
  "indicatif",
  "itertools 0.14.0",
@@ -1818,6 +1819,32 @@ dependencies = [
  "wgpu",
  "whoami",
  "windows 0.62.2",
+]
+
+[[package]]
+name = "gyroflow-render"
+version = "0.1.0"
+dependencies = [
+ "core-foundation-sys",
+ "ffmpeg-next",
+ "filetime_creation",
+ "futures-intrusive",
+ "gyroflow-core",
+ "itertools 0.14.0",
+ "jni",
+ "lazy_static",
+ "log",
+ "metal",
+ "ndk",
+ "ndk-context",
+ "ndk-sys",
+ "parking_lot",
+ "pollster",
+ "qmetaobject",
+ "qml-video-rs",
+ "regex",
+ "simplelog",
+ "ureq",
 ]
 
 [[package]]
